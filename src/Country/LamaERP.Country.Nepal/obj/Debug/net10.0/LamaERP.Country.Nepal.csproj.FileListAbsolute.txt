@@ -1,0 +1,15 @@
+C:\Projects\zzz\LamaErp\src\Country\LamaERP.Country.Nepal\bin\Debug\net10.0\LamaERP.Country.Nepal.deps.json
+C:\Projects\zzz\LamaErp\src\Country\LamaERP.Country.Nepal\bin\Debug\net10.0\LamaERP.Country.Nepal.dll
+C:\Projects\zzz\LamaErp\src\Country\LamaERP.Country.Nepal\bin\Debug\net10.0\LamaERP.Country.Nepal.pdb
+C:\Projects\zzz\LamaErp\src\Country\LamaERP.Country.Nepal\bin\Debug\net10.0\LamaERP.Platform.Core.dll
+C:\Projects\zzz\LamaErp\src\Country\LamaERP.Country.Nepal\bin\Debug\net10.0\LamaERP.Platform.Core.pdb
+C:\Projects\zzz\LamaErp\src\Country\LamaERP.Country.Nepal\obj\Debug\net10.0\LamaERP.Country.Nepal.csproj.AssemblyReference.cache
+C:\Projects\zzz\LamaErp\src\Country\LamaERP.Country.Nepal\obj\Debug\net10.0\LamaERP.Country.Nepal.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\zzz\LamaErp\src\Country\LamaERP.Country.Nepal\obj\Debug\net10.0\LamaERP.Country.Nepal.AssemblyInfoInputs.cache
+C:\Projects\zzz\LamaErp\src\Country\LamaERP.Country.Nepal\obj\Debug\net10.0\LamaERP.Country.Nepal.AssemblyInfo.cs
+C:\Projects\zzz\LamaErp\src\Country\LamaERP.Country.Nepal\obj\Debug\net10.0\LamaERP.Country.Nepal.csproj.CoreCompileInputs.cache
+C:\Projects\zzz\LamaErp\src\Country\LamaERP.Country.Nepal\obj\Debug\net10.0\LamaERP..2DE0500F.Up2Date
+C:\Projects\zzz\LamaErp\src\Country\LamaERP.Country.Nepal\obj\Debug\net10.0\LamaERP.Country.Nepal.dll
+C:\Projects\zzz\LamaErp\src\Country\LamaERP.Country.Nepal\obj\Debug\net10.0\refint\LamaERP.Country.Nepal.dll
+C:\Projects\zzz\LamaErp\src\Country\LamaERP.Country.Nepal\obj\Debug\net10.0\LamaERP.Country.Nepal.pdb
+C:\Projects\zzz\LamaErp\src\Country\LamaERP.Country.Nepal\obj\Debug\net10.0\ref\LamaERP.Country.Nepal.dll

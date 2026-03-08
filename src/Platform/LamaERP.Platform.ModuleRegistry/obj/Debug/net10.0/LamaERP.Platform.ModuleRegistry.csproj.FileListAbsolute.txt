@@ -1,0 +1,11 @@
+C:\Projects\zzz\LamaErp\src\Platform\LamaERP.Platform.ModuleRegistry\bin\Debug\net10.0\LamaERP.Platform.ModuleRegistry.deps.json
+C:\Projects\zzz\LamaErp\src\Platform\LamaERP.Platform.ModuleRegistry\bin\Debug\net10.0\LamaERP.Platform.ModuleRegistry.dll
+C:\Projects\zzz\LamaErp\src\Platform\LamaERP.Platform.ModuleRegistry\bin\Debug\net10.0\LamaERP.Platform.ModuleRegistry.pdb
+C:\Projects\zzz\LamaErp\src\Platform\LamaERP.Platform.ModuleRegistry\obj\Debug\net10.0\LamaERP.Platform.ModuleRegistry.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\zzz\LamaErp\src\Platform\LamaERP.Platform.ModuleRegistry\obj\Debug\net10.0\LamaERP.Platform.ModuleRegistry.AssemblyInfoInputs.cache
+C:\Projects\zzz\LamaErp\src\Platform\LamaERP.Platform.ModuleRegistry\obj\Debug\net10.0\LamaERP.Platform.ModuleRegistry.AssemblyInfo.cs
+C:\Projects\zzz\LamaErp\src\Platform\LamaERP.Platform.ModuleRegistry\obj\Debug\net10.0\LamaERP.Platform.ModuleRegistry.csproj.CoreCompileInputs.cache
+C:\Projects\zzz\LamaErp\src\Platform\LamaERP.Platform.ModuleRegistry\obj\Debug\net10.0\LamaERP.Platform.ModuleRegistry.dll
+C:\Projects\zzz\LamaErp\src\Platform\LamaERP.Platform.ModuleRegistry\obj\Debug\net10.0\refint\LamaERP.Platform.ModuleRegistry.dll
+C:\Projects\zzz\LamaErp\src\Platform\LamaERP.Platform.ModuleRegistry\obj\Debug\net10.0\LamaERP.Platform.ModuleRegistry.pdb
+C:\Projects\zzz\LamaErp\src\Platform\LamaERP.Platform.ModuleRegistry\obj\Debug\net10.0\ref\LamaERP.Platform.ModuleRegistry.dll

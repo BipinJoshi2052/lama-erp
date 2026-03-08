@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "ELaAj1t1K3s=",
+  "success": true,
+  "projectFilePath": "C:\\Projects\\zzz\\LamaErp\\src\\ApiGateway\\LamaERP.ApiGateway.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Bipin\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.3\\microsoft.aspnetcore.openapi.10.0.3.nupkg.sha512",
+    "C:\\Users\\Bipin\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

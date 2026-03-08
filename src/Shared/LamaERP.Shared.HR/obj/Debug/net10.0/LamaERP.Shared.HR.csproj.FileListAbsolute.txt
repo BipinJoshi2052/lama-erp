@@ -1,0 +1,11 @@
+C:\Projects\zzz\LamaErp\src\Shared\LamaERP.Shared.HR\bin\Debug\net10.0\LamaERP.Shared.HR.deps.json
+C:\Projects\zzz\LamaErp\src\Shared\LamaERP.Shared.HR\bin\Debug\net10.0\LamaERP.Shared.HR.dll
+C:\Projects\zzz\LamaErp\src\Shared\LamaERP.Shared.HR\bin\Debug\net10.0\LamaERP.Shared.HR.pdb
+C:\Projects\zzz\LamaErp\src\Shared\LamaERP.Shared.HR\obj\Debug\net10.0\LamaERP.Shared.HR.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\zzz\LamaErp\src\Shared\LamaERP.Shared.HR\obj\Debug\net10.0\LamaERP.Shared.HR.AssemblyInfoInputs.cache
+C:\Projects\zzz\LamaErp\src\Shared\LamaERP.Shared.HR\obj\Debug\net10.0\LamaERP.Shared.HR.AssemblyInfo.cs
+C:\Projects\zzz\LamaErp\src\Shared\LamaERP.Shared.HR\obj\Debug\net10.0\LamaERP.Shared.HR.csproj.CoreCompileInputs.cache
+C:\Projects\zzz\LamaErp\src\Shared\LamaERP.Shared.HR\obj\Debug\net10.0\LamaERP.Shared.HR.dll
+C:\Projects\zzz\LamaErp\src\Shared\LamaERP.Shared.HR\obj\Debug\net10.0\refint\LamaERP.Shared.HR.dll
+C:\Projects\zzz\LamaErp\src\Shared\LamaERP.Shared.HR\obj\Debug\net10.0\LamaERP.Shared.HR.pdb
+C:\Projects\zzz\LamaErp\src\Shared\LamaERP.Shared.HR\obj\Debug\net10.0\ref\LamaERP.Shared.HR.dll

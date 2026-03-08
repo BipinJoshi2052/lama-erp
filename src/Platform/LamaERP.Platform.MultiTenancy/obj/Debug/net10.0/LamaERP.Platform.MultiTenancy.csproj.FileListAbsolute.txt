@@ -1,0 +1,11 @@
+C:\Projects\zzz\LamaErp\src\Platform\LamaERP.Platform.MultiTenancy\bin\Debug\net10.0\LamaERP.Platform.MultiTenancy.deps.json
+C:\Projects\zzz\LamaErp\src\Platform\LamaERP.Platform.MultiTenancy\bin\Debug\net10.0\LamaERP.Platform.MultiTenancy.dll
+C:\Projects\zzz\LamaErp\src\Platform\LamaERP.Platform.MultiTenancy\bin\Debug\net10.0\LamaERP.Platform.MultiTenancy.pdb
+C:\Projects\zzz\LamaErp\src\Platform\LamaERP.Platform.MultiTenancy\obj\Debug\net10.0\LamaERP.Platform.MultiTenancy.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\zzz\LamaErp\src\Platform\LamaERP.Platform.MultiTenancy\obj\Debug\net10.0\LamaERP.Platform.MultiTenancy.AssemblyInfoInputs.cache
+C:\Projects\zzz\LamaErp\src\Platform\LamaERP.Platform.MultiTenancy\obj\Debug\net10.0\LamaERP.Platform.MultiTenancy.AssemblyInfo.cs
+C:\Projects\zzz\LamaErp\src\Platform\LamaERP.Platform.MultiTenancy\obj\Debug\net10.0\LamaERP.Platform.MultiTenancy.csproj.CoreCompileInputs.cache
+C:\Projects\zzz\LamaErp\src\Platform\LamaERP.Platform.MultiTenancy\obj\Debug\net10.0\LamaERP.Platform.MultiTenancy.dll
+C:\Projects\zzz\LamaErp\src\Platform\LamaERP.Platform.MultiTenancy\obj\Debug\net10.0\refint\LamaERP.Platform.MultiTenancy.dll
+C:\Projects\zzz\LamaErp\src\Platform\LamaERP.Platform.MultiTenancy\obj\Debug\net10.0\LamaERP.Platform.MultiTenancy.pdb
+C:\Projects\zzz\LamaErp\src\Platform\LamaERP.Platform.MultiTenancy\obj\Debug\net10.0\ref\LamaERP.Platform.MultiTenancy.dll

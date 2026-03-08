@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "LamaERP.Platform.Defaults/1.0.0": {
+        "dependencies": {
+          "LamaERP.Platform.Core": "1.0.0"
+        },
+        "runtime": {
+          "LamaERP.Platform.Defaults.dll": {}
+        }
+      },
+      "LamaERP.Platform.Core/1.0.0": {
+        "runtime": {
+          "LamaERP.Platform.Core.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "LamaERP.Platform.Defaults/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "LamaERP.Platform.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

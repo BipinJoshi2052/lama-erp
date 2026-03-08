@@ -1,0 +1,11 @@
+C:\Projects\zzz\LamaErp\src\Platform\LamaERP.Platform.Core\bin\Debug\net10.0\LamaERP.Platform.Core.deps.json
+C:\Projects\zzz\LamaErp\src\Platform\LamaERP.Platform.Core\bin\Debug\net10.0\LamaERP.Platform.Core.dll
+C:\Projects\zzz\LamaErp\src\Platform\LamaERP.Platform.Core\bin\Debug\net10.0\LamaERP.Platform.Core.pdb
+C:\Projects\zzz\LamaErp\src\Platform\LamaERP.Platform.Core\obj\Debug\net10.0\LamaERP.Platform.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\zzz\LamaErp\src\Platform\LamaERP.Platform.Core\obj\Debug\net10.0\LamaERP.Platform.Core.AssemblyInfoInputs.cache
+C:\Projects\zzz\LamaErp\src\Platform\LamaERP.Platform.Core\obj\Debug\net10.0\LamaERP.Platform.Core.AssemblyInfo.cs
+C:\Projects\zzz\LamaErp\src\Platform\LamaERP.Platform.Core\obj\Debug\net10.0\LamaERP.Platform.Core.csproj.CoreCompileInputs.cache
+C:\Projects\zzz\LamaErp\src\Platform\LamaERP.Platform.Core\obj\Debug\net10.0\LamaERP.Platform.Core.dll
+C:\Projects\zzz\LamaErp\src\Platform\LamaERP.Platform.Core\obj\Debug\net10.0\refint\LamaERP.Platform.Core.dll
+C:\Projects\zzz\LamaErp\src\Platform\LamaERP.Platform.Core\obj\Debug\net10.0\LamaERP.Platform.Core.pdb
+C:\Projects\zzz\LamaErp\src\Platform\LamaERP.Platform.Core\obj\Debug\net10.0\ref\LamaERP.Platform.Core.dll

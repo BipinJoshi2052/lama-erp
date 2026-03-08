@@ -1,0 +1,6 @@
+@LamaERP.ApiGateway_HostAddress = http://localhost:5070
+
+GET {{LamaERP.ApiGateway_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,27 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ApiGateway/LamaERP.ApiGateway.csproj" />
+    <Project Path="src/AppHost/LamaERP.AppHost.csproj" />
+  </Folder>
+  <Folder Name="/src/Country/">
+    <Project Path="src/Country/LamaERP.Country.Nepal/LamaERP.Country.Nepal.csproj" />
+  </Folder>
+  <Folder Name="/src/Platform/">
+    <Project Path="src/Platform/LamaERP.Platform.Audit/LamaERP.Platform.Audit.csproj" />
+    <Project Path="src/Platform/LamaERP.Platform.Configuration/LamaERP.Platform.Configuration.csproj" />
+    <Project Path="src/Platform/LamaERP.Platform.Core/LamaERP.Platform.Core.csproj" />
+    <Project Path="src/Platform/LamaERP.Platform.Defaults/LamaERP.Platform.Defaults.csproj" />
+    <Project Path="src/Platform/LamaERP.Platform.Identity/LamaERP.Platform.Identity.csproj" />
+    <Project Path="src/Platform/LamaERP.Platform.ModuleRegistry/LamaERP.Platform.ModuleRegistry.csproj" />
+    <Project Path="src/Platform/LamaERP.Platform.MultiTenancy/LamaERP.Platform.MultiTenancy.csproj" />
+    <Project Path="src/Platform/LamaERP.Platform.Workers/LamaERP.Platform.Workers.csproj" />
+  </Folder>
+  <Folder Name="/src/Shared/">
+    <Project Path="src/Shared/LamaERP.Shared.Files/LamaERP.Shared.Files.csproj" />
+    <Project Path="src/Shared/LamaERP.Shared.HR/LamaERP.Shared.HR.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/LamaERP.Country.Nepal.Tests/LamaERP.Country.Nepal.Tests.csproj" />
+    <Project Path="tests/LamaERP.Platform.Core.Tests/LamaERP.Platform.Core.Tests.csproj" />
+  </Folder>
+</Solution>
